@@ -1,0 +1,16 @@
+pandas
+numpy
+requests
+tweepy
+nltk
+spacy
+scikit-learn
+streamlit
+wordcloud
+matplotlib
+plotly
+python-dotenv
+sqlite-utils
+langdetect
+folium
+seaborn
