@@ -193,5 +193,5 @@ streamlit run app/app.py
 Projet développé dans le cadre du **Hackathon EFREI 2025**
 
 * **Thelma LUM**
-* **Mai PHUONG**
+* **Mai DAO**
 

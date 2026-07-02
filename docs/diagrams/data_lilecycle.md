@@ -1,0 +1,19 @@
+Collecte
+   │
+   ▼
+Stockage
+   │
+   ▼
+Nettoyage
+   │
+   ▼
+Transformation
+   │
+   ▼
+Validation
+   │
+   ▼
+Analyse
+   │
+   ▼
+Archivage
